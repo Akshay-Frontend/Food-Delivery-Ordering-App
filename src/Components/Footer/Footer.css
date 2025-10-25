@@ -1,0 +1,128 @@
+.footer{
+    color: #d9d9d9;
+    background-color: #323232;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px ;
+    padding: 20px 8vw;
+    padding-top: 80px ;
+    margin-top: 80px ;
+   
+}
+
+.footer-content{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr ;
+    gap: 80px ;
+}
+.footer-content-left , .footer-content-right , .footer-content-center   {
+ display: flex;
+ flex-direction: column;
+ align-items: start;
+ gap: 20px ;
+}
+.footer-content-left li , .footer-content-right li, .footer-content-center li {
+list-style: none;
+margin-bottom: 10px ;
+   cursor: pointer;
+}
+
+.footer-content-right h2, .footer-content-center h2 {
+color: white;
+font-size: large;
+font-weight: 600;
+}
+
+.footer-social-icon{
+    width: 40px;
+    margin-right: 15px ;
+    display: flex;
+    gap: 1.5rem ;
+    cursor: pointer;
+   
+}
+
+.footer hr {
+    width: 100%;
+    height: 2px ;
+    max-width: 20px 0 ;
+    background-color: gray;
+    border: none;
+}
+
+/*   Responsive chat g  */
+
+@media (max-width: 480px) {
+  .footer-content {
+   display: flex;
+   flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+  
+
+.img1,.img2, .img3 {
+    margin-left: 0.6rem ;
+    cursor: pointer;        
+
+  }
+  
+   .footer-content-center{
+    align-items: center ;
+    text-align: center;
+   }
+ 
+   .footer-content-right {
+    align-items: center ;
+    text-align: center;
+   }
+}
+
+/* 📱 Tablet (max-width: 768px) */
+@media (max-width: 768px) {
+  .footer-content {
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+    width: 80%;
+  }
+ 
+  
+   .navbar {
+  position: sticky;
+  top: 0;
+  z-index: 9999; /* 👈 सबसे ऊपर दिखाने के लिए बड़ा z-index */
+}
+
+.navbar-menu {
+  z-index: 9999; /* 👈 dropdown भी ऊपर रहे */
+  position: absolute; /* ताकि header के ऊपर आ सके */
+}
+ .navbar-menu li{
+    margin-left: 2rem ;
+    cursor: pointer; 
+ }
+.navbar .active{
+    padding-bottom: none     ;
+    width: 15%;
+    border-bottom: 2px solid #49557e;
+   
+}
+
+  .footer-content-left,
+  .footer-content-center,
+  .footer-content-right {
+    min-width: 200px;
+  }
+}
+
+
+/* @media (max-width: 1024px)  {
+    
+    .explore-menu-list {
+        gap: 60px ;
+    }
+
+} */

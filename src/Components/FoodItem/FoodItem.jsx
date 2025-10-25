@@ -1,0 +1,51 @@
+import React, { useContext } from "react";
+import "./FoodItem.css";
+import { assets } from "../../assets/assets";
+import { StoreContext } from "../../Context Api use/StoreContext";
+
+const FoodItem = ({ id, name, price, description, image }) => {
+  const { cartItem, addToCart, removeFromCart } = useContext(StoreContext); // setCartItem ye remove kr di-ya  de-str char se
+
+  return (
+    <div className="food-item">
+      <div className="food-item-img-container">
+        <img className="food-item-img" src={image} alt={image} />
+        {!cartItem[id] ? (
+          <img
+            className="add"
+            onClick={() => addToCart(id)}
+            src={assets.add_icon_white}
+            alt={assets.add_icon_white}
+          />
+        ) : (
+          <div className="food-item-counter">
+            <img
+              onClick={() => removeFromCart(id)}
+              src={assets.remove_icon_red}
+              alt={assets.remove_icon_red}
+            />
+            <p> {cartItem[id]} </p>
+            <img
+              onClick={() => addToCart(id)}
+              src={assets.add_icon_green}
+              alt={assets.add_icon_green}
+            />
+          </div>
+        )}
+      </div>
+
+      <div className="food-item-info">
+        <div className="food-item-name-rating">
+          <p>{name} </p>
+          <img src={assets.rating_starts} alt={assets.rating_starts} />
+        </div>
+        <div className="food-item-des">
+          {description}
+          <p className="food-item-price"> ${price} </p>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default FoodItem;
