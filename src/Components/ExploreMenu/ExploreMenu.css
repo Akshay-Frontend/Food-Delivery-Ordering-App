@@ -13,15 +13,18 @@
 .explore-menu-test {
   max-width: 60%;
   columns: #808080;
-}
+} 
+/*  ********************************************************** */
 
-.explore-menu-list {
+
+ .explore-menu-list {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 50px;
-  text-align: center;
- overflow-x: scroll;
+  gap: 34px;
+ text-align: center;
+  overflow-x: auto;
+  scroll-behavior: smooth;
 }
 
 .explore-menu-list::-webkit-scrollbar {
@@ -55,35 +58,9 @@
   padding: 2px;
 } 
 
- /* @media (max-width: 768px) {
-  .explore-menu-list {
-    margin-left: 3.4rem;
-  }
-}  */
 
+/* *************************************************************************  impotant  */
 
-.explore-menu {
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-}
-
-
-
-.explore-menu-test {
-  max-width: 60%;
-  color: #808080;
-}
-
-.explore-menu-list {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 50px;
-  text-align: center;
-  overflow-x: auto;
-  scroll-behavior: smooth;
-}
 
 .explore-menu-list::-webkit-scrollbar {
   display: none;
@@ -120,17 +97,33 @@
   padding: 2px;
 }
 
-/* @media (max-width: 768px) {
+
+ @media (max-width: 1024px) {
   .explore-menu-list {
-    gap: 40px;
-    justify-content: flex-start;
-    padding-left: 1rem;
+    gap: 0px ;
   }
+} 
+  @media (max-width: 768px) {
+  .explore-menu-list {
+    gap: 33px ;
+  }
+} 
 
-} */
+ @media (max-width: 375px) {
+    .explore-menu-list {
+        margin-right: 30px;
+      
+    }
+  } 
 
 
 
- 
+
+
+
+
+
+
+
 
 
